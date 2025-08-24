@@ -1,0 +1,109 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Document</title>
+      <link rel="stylesheet" href="eugene.css">
+      <script src="https://kit.fontawesome.com/b89e8415ab.js" crossorigin="anonymous"></script>
+      
+  </head>
+  <body>
+  <div class="about">
+      <nav>
+          <a href="#"><img src="logo.PNG" alt="logo"></a>
+        
+          <div class="nav-links" id="navLinks">
+
+              <i class="fa-sharp fa-solid fa-xmark" onclick="hidemenu()"></i>
+      
+              <ul>
+                 <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="courses.html">COURSE</a></li>
+                <li><a href="blog.html">BLOG</a></li>
+                <li><a href="contact.html">CONTACT</a></li>  
+              </ul>
+          </div>
+          <i class="fa-sharp fa-solid fa-bars" onclick="showmenu()"></i>
+          
+      </nav>
+          <h1>Contact Us</h1>
+      </div>
+  </div>  
+
+  <!--Contact Us-->
+
+  <section class="location">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7925.270752079708!2d-1.6544884556461719!3d6.692004123213608!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdb97114c975107%3A0xd24b135d413dba39!2sEstate%20Methodist!5e0!3m2!1sen!2sgh!4v1755945899400!5m2!1sen!2sgh" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+   
+  </section>
+
+  <section class="contact-us">
+     <div class="row">
+      <div class="contact-col">
+        <div>
+          <i class="fa-solid fa-house"></i>
+          <span>
+            <h5> XYZ Road ABC Building </h5>
+            <p>Bangalore, Karnataka</p>
+          </span>
+        </div>
+        <div>
+          <i class="fa-solid fa-phone"></i>
+          <span>
+            <h5> 0553872293 </h5>
+            <p>Nonday to Saturday, 10am to 6pm</p>
+          </span>
+        </div>
+        <div>
+          <i class="fa-solid fa-envelope"></i>
+          <span>
+            <h5>info@1spiritcoding,com </h5>
+            <p>Email Us your Querry</p>
+          </span>
+        </div> 
+      </div>
+
+      <div class="contact-col">
+        <form action="">
+          <input type="text" placeholder="Enter your name" required>
+          <input type="email" placeholder="Enter your Email address" required>
+          <input type="text" placeholder="Enter your Subject" required>
+          <textarea rows="" placeholder="Message"></textarea>
+          <button type="submit" class="hero-btn red-btn">Send Message</button>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+          
+
+  <!----footer--->
+  <section class="footer">
+      <h4>About Us</h4>
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aspernatur qu<br> nulla quidem aut earum quaerat rerum dolor repudiandae architecto! Possimus, quam quod? Quia suscipit qui molestias obcaecati magnam, accusamus nulla!</p>
+      <div class="icons">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-linkedin"></i>
+      </div>
+      <p>made with <i class="fa-solid fa-heart"></i> by 1Spirit Web</p>
+  </section>
+
+
+  <!------javascript for toggle menu------>
+      <script>
+          var navLinks = document.getElementById('navLinks') 
+          function showmenu() {
+              navLinks.style.right ='0'
+          }
+          function hidemenu() {
+              navLinks.style.right ='-200px'
+          }
+      </script>
+  </body>
+  </html> 
